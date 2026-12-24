@@ -3,4 +3,3 @@ Allow: /
 
 Sitemap: https://mapo-room-note.infonest.online/sitemap.xml
 Sitemap: https://mapo-room-note.infonest.online/sitemap-pages.xml
-
